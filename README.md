@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=220&section=header&text=Elvis%20Quinteros&fontSize=58&fontColor=ffffff&fontAlignY=35&desc=Ingeniero%20de%20Software%20Backend%20%C2%B7%20Arquitectura%20de%20Sistemas%20Distribuidos&descSize=17&descAlignY=56&descColor=ffffff&animation=fadeIn" width="100%" alt="Elvis D. Quinteros S. — Ingeniero de Software Backend · Arquitectura de Sistemas Distribuidos" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2744,100:2d1b4e&height=220&section=header&text=Elvis%20Quinteros&fontSize=58&fontColor=ffffff&fontAlignY=35&desc=Ingeniero%20de%20Software%20Backend%20%C2%B7%20Arquitectura%20de%20Sistemas%20Distribuidos&descSize=17&descAlignY=56&descColor=c9d1d9&animation=fadeIn" width="100%" alt="Elvis D. Quinteros S. — Ingeniero de Software Backend · Arquitectura de Sistemas Distribuidos" />
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
       <br/>
       <img src="https://api.iconify.design/lucide/shield-check.svg?color=%233fb950&width=40" alt="DevSecOps" />
       <h4>DevSecOps</h4>
-      <sub>Seguridad dentro del pipeline</sub>
+      <sub>SAST · SCA · DAST · IaC · Pentesting</sub>
       <br/><br/>
     </td>
     <td align="center" width="280">
@@ -75,6 +75,68 @@
 
 <br/><br/>
 
+<h3 align="center">Seguridad en el ciclo de desarrollo</h3>
+
+<p align="center"><sub>Si no pasa los controles, no se despliega.</sub></p>
+
+<table align="center">
+  <tr>
+    <th>Práctica</th>
+    <th>Qué cubre</th>
+    <th>Herramientas</th>
+  </tr>
+  <tr>
+    <td><b>SAST</b></td>
+    <td>Análisis estático de seguridad del código</td>
+    <td>
+      <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
+      <img src="https://img.shields.io/badge/Semgrep-2E8B57?style=flat-square&logo=semgrep&logoColor=white" alt="Semgrep" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>SCA</b></td>
+    <td>Composición del software y vulnerabilidades en dependencias</td>
+    <td>
+      <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" alt="Trivy" />
+      <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>DAST</b></td>
+    <td>Análisis dinámico de seguridad y pruebas de penetración</td>
+    <td>
+      <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>IaC Security</b></td>
+    <td>Seguridad de la infraestructura como código</td>
+    <td>
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+      <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
+      <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" alt="Trivy" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Secretos</b></td>
+    <td>Gestión segura de credenciales y llaves</td>
+    <td>
+      <img src="https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black" alt="HashiCorp Vault" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>CI/CD</b></td>
+    <td>Pipelines con controles de seguridad integrados</td>
+    <td>
+      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+      <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <h3 align="center">Stack</h3>
 
 <p align="center">
@@ -82,7 +144,7 @@
   <br/>
   <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,rabbitmq,nginx&perline=5" alt="Datos y mensajería" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git&perline=4" alt="DevSecOps" />
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,gitlab,githubactions,terraform,ansible,linux,git&perline=8" alt="DevOps e infraestructura" />
 </p>
 
 <br/>
@@ -120,5 +182,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,100:1f6feb&height=110&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b4e,50:0f2744,100:0d1117&height=110&section=footer" width="100%" alt="" />
 </p>
