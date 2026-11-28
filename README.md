@@ -3,21 +3,56 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=e6edf3" alt="LinkedIn" /></a>
-  <a href="mailto:TU-CORREO@ejemplo.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=e6edf3" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/elvis-david-quinteros-siles-2939a6225"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=e6edf3" alt="LinkedIn" /></a>
+  <a href="mailto:dquinteros630@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=e6edf3" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Diplomado-DevSecOps-0d1117?style=for-the-badge&logo=securityscorecard&logoColor=e6edf3" alt="Diplomado DevSecOps" />
   <img src="https://img.shields.io/badge/Santa_Cruz-Bolivia-0d1117?style=for-the-badge" alt="Bolivia" />
 </p>
 
 <br/>
 
-<h3 align="center">Diseño sistemas que siguen siendo correctos cuando todo lo demás falla.</h3>
+<h2 align="center">Los sistemas distribuidos no fallan en el diagrama.<br/>Fallan en producción, con usuarios reales y a la peor hora.</h2>
+
+<p align="center"><b>Mi trabajo es diseñarlos para que eso no ocurra.</b></p>
 
 <br/>
 
-Soy **Ingeniero de Sistemas** con **Diplomado en DevSecOps**. Trabajo como ingeniero de software en la **DTIC de la Universidad Autónoma Gabriel René Moreno**, construyendo y manteniendo plataformas que soportan la operación de toda la institución.
+<p align="center">
+  <b>Ingeniero de Sistemas</b> &nbsp;·&nbsp; <b>Diplomado en DevSecOps</b> &nbsp;·&nbsp; <b>Software Engineer en DTIC — UAGRM</b>
+</p>
 
-Me especializo en **backend y arquitectura distribuida**: dominios bien delimitados, servicios que se comunican por eventos, consistencia sin transacciones globales y pipelines donde la seguridad es una condición para desplegar, no un trámite. Hoy aplico esa misma base de ingeniería a la construcción de **agentes de IA** listos para producción.
+<br/>
+
+Construyo las plataformas que sostienen la operación diaria de la **Universidad Autónoma Gabriel René Moreno**, una de las instituciones más grandes de Bolivia. Es un entorno donde un error no es un *bug* más: es un trámite detenido, un docente sin acceso o un proceso académico que no avanza.
+
+Ese contexto me enseñó a pensar distinto. Antes de preguntar *cómo lo programo*, pregunto *qué pasa cuando falle*: si se cae un servicio, si un mensaje llega dos veces, si alguien intenta entrar por donde no debe. La arquitectura que propongo nace de esas respuestas.
+
+<br/>
+
+## Lo que aporto a un equipo
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Arquitectura que resiste el crecimiento</h4>
+      Diseño con <b>DDD</b> y <b>microservicios</b> para que cada parte del sistema evolucione sin arrastrar al resto. Menos acoplamiento y menos miedo a cada despliegue.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Consistencia sin transacciones globales</h4>
+      <b>Saga</b>, <b>Transactional Outbox</b> y consumidores idempotentes sobre <b>Apache Kafka</b>: los datos cuadran aunque la red, los servicios o los mensajes fallen.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Seguridad como requisito, no como parche</h4>
+      Con formación especializada en <b>DevSecOps</b>, integro los controles de seguridad dentro del pipeline. Lo que no los supera no llega a producción.
+    </td>
+    <td width="50%" valign="top">
+      <h4>IA con ingeniería de verdad</h4>
+      Construyo <b>agentes de IA</b> conectados a backends reales, con los mismos estándares de confiabilidad, trazabilidad y seguridad que exijo a cualquier servicio crítico.
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -41,9 +76,9 @@ engineer:
 
 <br/>
 
-## Arquitectura
+## Arquitectura de referencia
 
-Referencia del tipo de sistemas que diseño: escritura transaccional, publicación confiable de eventos, coordinación por Saga y modelos de lectura independientes.
+Así se ve un flujo bien diseñado: la escritura es transaccional, los eventos se publican sin pérdidas, los servicios se coordinan con Saga y la lectura escala por su cuenta.
 
 ```mermaid
 flowchart LR
@@ -81,17 +116,22 @@ flowchart LR
 
 <br/>
 
-## Principios de ingeniería
+## Decisiones que no negocio
 
-**El dominio define la arquitectura.** Los límites de cada servicio salen de los *bounded contexts* del negocio, no del esquema de la base de datos.
+> **El negocio dibuja los límites; la base de datos los respeta.**
+> Cada servicio nace de un *bounded context*, no de una tabla.
 
-**Ningún evento se pierde.** El estado y el evento se guardan en la misma transacción (*Transactional Outbox*). Los consumidores son idempotentes porque la entrega *at-least-once* es la realidad, no la excepción.
+> **Un evento perdido es un dato corrupto que nadie ve venir.**
+> Estado y evento se guardan en la misma transacción. Los consumidores son idempotentes, porque la entrega *at-least-once* es la regla, no la excepción.
 
-**Leer y escribir son problemas distintos.** Con CQRS, cada lado se modela y escala según su propia carga.
+> **Leer y escribir son problemas distintos.**
+> Con CQRS, cada lado se modela, optimiza y escala según su propia carga.
 
-**No existe el rollback distribuido.** Cada paso de una Saga tiene su compensación, y elijo coreografía u orquestación según el acoplamiento y la visibilidad que necesita el flujo.
+> **En un sistema distribuido no existe el rollback.**
+> Existe la compensación. Cada paso de una Saga sabe deshacerse, y elijo coreografía u orquestación según cuánto control y visibilidad exige el flujo.
 
-**La seguridad se integra desde el diseño.** Análisis de código, dependencias, imágenes y secretos dentro del pipeline: si no pasa los controles, no se despliega.
+> **Lo que no es seguro no está terminado.**
+> El análisis de código, dependencias, imágenes y secretos forma parte de la definición de *listo*.
 
 <br/>
 
@@ -114,6 +154,13 @@ flowchart LR
 
 ---
 
+<h3 align="center">¿Tu sistema necesita crecer sin romperse?</h3>
+
 <p align="center">
-  <sub>Abierto a conversar sobre arquitectura distribuida, plataformas seguras y agentes de IA en producción.</sub>
+  Arquitectura distribuida, plataformas seguras o agentes de IA en producción: si es un problema difícil, me interesa.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/Hablemos_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Hablemos en LinkedIn" /></a>
+  <a href="mailto:TU-CORREO@ejemplo.com"><img src="https://img.shields.io/badge/Escríbeme-1f2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Escríbeme" /></a>
 </p>
