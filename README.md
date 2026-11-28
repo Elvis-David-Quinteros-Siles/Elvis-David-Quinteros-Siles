@@ -46,7 +46,3 @@
 <br/>
 
 <p align="center"><b>¿Un sistema que tiene que crecer sin romperse? Hablemos.</b></p>
-
-<img width="1100" height="630" alt="arquitectura-light" src="https://github.com/user-attachments/assets/4a25bb68-0e5f-4175-9532-ed069b51df40" />
-
-<img width="1100" height="630" alt="arquitectura-dark" src="https://github.com/user-attachments/assets/9b3d0e96-f51e-4449-b3fa-d3568c6c24b3" />
