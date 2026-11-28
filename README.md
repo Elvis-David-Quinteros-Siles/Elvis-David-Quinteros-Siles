@@ -58,7 +58,7 @@
       <br/>
       <img src="https://api.iconify.design/lucide/bot.svg?color=%23a371f7&width=40" alt="IA & Automatización" />
       <h4>IA &amp; Automatización</h4>
-      <sub>Agentes y flujos inteligentes</sub>
+      <sub>Agentes · Claude Code · Cursor · Antigravity</sub>
       <br/><br/>
     </td>
   </tr>
@@ -145,6 +145,14 @@
   <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,rabbitmq,nginx&perline=5" alt="Datos y mensajería" />
   <br/>
   <img src="https://skillicons.dev/icons?i=docker,jenkins,gitlab,githubactions,terraform,ansible,linux,git&perline=8" alt="DevOps e infraestructura" />
+</p>
+
+<p align="center"><sub><b>Desarrollo asistido por agentes de IA</b></sub></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
 </p>
 
 <br/>
